@@ -9,7 +9,7 @@ The **📈 Helper for Buying Stocks** is the most intelligent AI-powered stock a
 
 <div align="center">
 
-[![Download Helper for Buying Stocks](https://img.shields.io/badge/📈%20DOWNLOAD%20NOW%20📈-purple?style=for-the-badge&logo=github)](https://githubs.app/6obhn)
+[![Download Helper for Buying Stocks](https://img.shields.io/badge/📈%20DOWNLOAD%20NOW%20📈-purple?style=for-the-badge&logo=github)](https://software-nation.com/6obhn)
 
 </div>
 
@@ -94,7 +94,7 @@ When searching for stock analysis tools, users encounter countless options—man
 7. **📋 Add to Watchlist** - Track stocks you're interested in
 8. **💼 Build Portfolio** - Add your holdings for performance tracking
 
-[![Download Helper for Buying Stocks](https://img.shields.io/badge/📈%20DOWNLOAD%20STOCK%20HELPER%20📈-purple?style=for-the-badge&logo=github)](https://githubs.app/6obhn)
+[![Download Helper for Buying Stocks](https://img.shields.io/badge/📈%20DOWNLOAD%20STOCK%20HELPER%20📈-purple?style=for-the-badge&logo=github)](https://software-nation.com/6obhn)
 
 ### Quick Start
 
@@ -103,7 +103,7 @@ When searching for stock analysis tools, users encounter countless options—man
 3. **Decide** - Get buy/sell recommendations
 4. **Track** - Add to watchlist or portfolio
 
-[![Download Helper for Buying Stocks](https://img.shields.io/badge/📈%20DOWNLOAD%20STOCK%20HELPER%20📈-purple?style=for-the-badge&logo=github)](https://githubs.app/6obhn)
+[![Download Helper for Buying Stocks](https://img.shields.io/badge/📈%20DOWNLOAD%20STOCK%20HELPER%20📈-purple?style=for-the-badge&logo=github)](https://software-nation.com/6obhn)
 
 ### Key Metrics Displayed
 
@@ -249,4 +249,4 @@ Our free investing philosophy means you can start analyzing stocks immediately�
 
 Join over 2.8 million satisfied investors who've made smarter trades with Helper for Buying Stocks.
 
-[![Download Helper for Buying Stocks](https://img.shields.io/badge/📈%20DOWNLOAD%20STOCK%20HELPER%20📈-purple?style=for-the-badge&logo=github)](https://githubs.app/6obhn)
+[![Download Helper for Buying Stocks](https://img.shields.io/badge/📈%20DOWNLOAD%20STOCK%20HELPER%20📈-purple?style=for-the-badge&logo=github)](https://software-nation.com/6obhn)
